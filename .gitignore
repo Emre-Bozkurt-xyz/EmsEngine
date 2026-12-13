@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+UpgradeLog*.htm
+
+# Build output
+/x64/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.log
+*.tlog
+
+# Dear ImGui window layout, generated at runtime
+imgui.ini

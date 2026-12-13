@@ -1,0 +1,10 @@
+* text=auto
+*.sln text eol=crlf
+*.vcxproj text eol=crlf
+*.vcxproj.filters text eol=crlf
+*.lib binary
+*.shader linguist-language=GLSL
+
+# Keep third-party code out of GitHub's language stats
+Dependencies/** linguist-vendored
+EmsEngine/src/vendor/** linguist-vendored
